@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# VS Code configurations (Removes platform dependencies)
+.vscode/
+
+# Local OS files
+.DS_Store
+Thumbs.db
